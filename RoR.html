@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Risk of Rain 2 - Database</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #e0e0e0;
+            line-height: 1.6;
+            /* Fondo azul oscuro con efecto de profundidad */
+            background: radial-gradient(circle at center, #1b2735 0%, #090a0f 100%);
+            background-attachment: fixed;
+            margin: 0;
+            padding: 40px;
+            min-height: 100vh;
+            /* Sutil textura de estrellas */
+            background-image: 
+                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px);
+            background-size: 550px 550px, 350px 350px, 250px 250px;
+        }
+
+        h1 {
+            color: #40e0d0; /* Cian brillante */
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            border-bottom: 1px solid #40e0d0;
+            padding-bottom: 15px;
+            text-shadow: 0 0 10px rgba(64, 224, 208, 0.5);
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            /* Fondo semi-transparente estilo cristal oscuro */
+            background: rgba(10, 15, 25, 0.85);
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid rgba(64, 224, 208, 0.3);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5), inset 0 0 15px rgba(64, 224, 208, 0.1);
+        }
+
+        b { color: #ffffff; }
+
+        /* Colores de rareza mejorados con brillo */
+        .comun { color: #ffffff; }
+        .raro { color: #44db44; font-weight: bold; }
+        .legendario { color: #ff4500; font-weight: bold; text-shadow: 0 0 8px #ff4500; }
+        .boss { color: #ffff4d; font-weight: bold; text-shadow: 0 0 8px #ffff4d; }
+        .lunar { color: #4ddbff; font-weight: bold; text-shadow: 0 0 8px #4ddbff; }
+
+        .section-title { 
+            font-size: 1.4em; 
+            margin-top: 30px; 
+            color: #40e0d0;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title::before {
+            content: "> ";
+            margin-right: 10px;
+            color: #40e0d0;
+        }
+
+        ul { 
+            list-style-type: none; 
+            padding-left: 10px; 
+        }
+
+        li { 
+            margin-bottom: 12px; 
+            padding: 8px;
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid rgba(64, 224, 208, 0.2);
+            transition: 0.3s;
+        }
+
+        li:hover {
+            background: rgba(64, 224, 208, 0.1);
+            transform: translateX(10px);
+        }
+
+        .footer-image { 
+            text-align: center; 
+            margin-top: 40px; 
+        }
+
+        img { 
+            max-width: 100%; 
+            border: 1px solid #40e0d0; 
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(64, 224, 208, 0.2);
+            transition: 0.4s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(64, 224, 208, 0.5);
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #40e0d0, transparent);
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>RISK OF RAIN 2</h1>
+        
+        <p style="text-align: center; font-style: italic;">"Sobrevive en un planeta desconocido. El tiempo es tu mayor enemigo."</p>
+
+        <div class="section-title"><b>Supervivientes</b></div>
+        <ul>
+            <li><b>Commando:</b> Versatilidad tactica y fuego rapido.</li>
+            <li><b>Huntress:</b> Agilidad extrema y flechas rastreadoras.</li>
+            <li><b>MUL-T:</b> Gran resistencia y cambio de armamento pesado.</li>
+            <li><b>Engineer:</b> Dominio del area mediante torretas automaticas.</li>
+            <li><b>Artificer:</b> Poder elemental para causar un gran da&ntilde;o de area.</li>
+            <li><b>Mercenary:</b> Maestro de la espada con alta movilidad aerea.</li>
+        </ul>
+
+        <hr>
+
+        <div class="section-title"><b>Clasificacion de Objetos</b></div>
+        <ul>
+            <li class="comun"><b>Comunes:</b> Mejoras fundamentales para la supervivencia.</li>
+            <li class="raro"><b>Raros:</b> Potenciadores que definen tu racha.</li>
+            <li class="legendario"><b>Legendarios:</b> Reliquias de poder inmenso.</li>
+            <li class="boss"><b>Objetos de Jefe:</b> Trofeos ganados en combate contra guardianes.</li>
+            <li class="lunar"><b>Objetos Lunares:</b> Un pacto de doble filo; gran poder a un gran costo.</li>
+        </ul>
+
+        <div class="footer-image">
+            <p><small>Haz clic en la imagen para cambiar de realidad:</small></p>
+            <a href="Ultrakill.html">
+                <img src="Ultrakill_cover.png" alt="Regresar">
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

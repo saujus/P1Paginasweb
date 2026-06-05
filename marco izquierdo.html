@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Lateral - Modo Oscuro</title>
+    <style>
+        /* Estilos generales para el modo oscuro */
+        body {
+            background-color: #121212; 
+            font-family: 'Consolas', 'Courier New', Courier, monospace; 
+            color: #e0e0e0; 
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            height: 94vh; 
+        }
+
+        /* Cabecera del menu */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .menu-titulo {
+            font-size: 1.4em;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .version {
+            font-size: 0.7em;
+            color: #888;
+            vertical-align: super;
+            margin-left: 3px;
+        }
+
+        /* Contenedor de navegacion */
+        nav {
+            display: flex;
+            flex-direction: column;
+            gap: 10px; 
+        }
+
+        /* Estilos base para todos los enlaces del menu */
+        nav a {
+            display: block;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            transition: all 0.2s ease-in-out;
+            font-weight: bold;
+        }
+
+        /* Estilo para el boton INICIO */
+        .inicio-link {
+            color: #ffffff;
+            background-color: #2a2a2a;
+            border: 1px solid #444;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .inicio-link:hover {
+            background-color: #383838;
+            border-color: #666;
+            transform: scale(1.02); 
+        }
+
+        .inicio-sub {
+            font-size: 0.8em;
+            font-weight: normal;
+            color: #aaa;
+            margin-left: 5px;
+        }
+
+        /* Titulos de seccion */
+        .seccion-titulo {
+            font-size: 0.9em;
+            text-transform: uppercase;
+            color: #777;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            padding-left: 5px;
+        }
+
+        /* Estilos especificos para los enlaces de juegos */
+        .juego-link {
+            border-left: 4px solid transparent; 
+        }
+
+        .juego-link:hover {
+            background-color: #1a1a1a;
+            padding-left: 20px; 
+        }
+
+        /* --- COLORES ESPECIFICOS --- */
+
+        /* Estilo Ultrakill (ROJO) */
+        .ultrakill-link {
+            color: #ff3333 !important; 
+        }
+        .ultrakill-link:hover {
+            border-left-color: #ff3333;
+            box-shadow: -5px 0 15px rgba(255, 51, 51, 0.3); 
+        }
+
+        /* Estilo Risk of Rain (AZUL) */
+        .ror-link {
+            color: #3399ff !important; 
+        }
+        .ror-link:hover {
+            border-left-color: #3399ff;
+            box-shadow: -5px 0 15px rgba(51, 153, 255, 0.3); 
+        }
+
+        /* Tags de genero/version junto al link */
+        .tag {
+            font-size: 0.75em;
+            font-weight: normal;
+            opacity: 0.7;
+            margin-left: 8px;
+        }
+
+        /* Pie de pagina */
+        footer {
+            margin-top: auto;
+            text-align: center;
+            font-size: 0.8em;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+            color: #666;
+        }
+
+        .cobaq {
+            color: #999;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="menu-titulo">MENU</span><span class="version">v.1</span>
+    </header>
+
+    <nav>
+        <a href="marco derecho.html" target="principal" class="inicio-link">
+            INICIO <span class="inicio-sub">(Main)</span>
+        </a>
+
+        <div class="seccion-titulo">Seleccion de archivos</div>
+        
+        <a href="Ultrakill.html" target="principal" class="juego-link ultrakill-link">
+            Ultrakill <span class="tag">FPS</span>
+        </a>
+        
+        <a href="RoR.html" target="principal" class="juego-link ror-link">
+            Risk of Rain <span class="tag">2</span>
+        </a>
+    </nav>
+
+    <footer>
+        Sistema <span class="cobaq">COBAQ</span><br>
+        Activo 2026
+    </footer>
+
+</body>
+</html>
